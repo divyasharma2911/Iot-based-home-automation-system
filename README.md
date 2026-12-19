@@ -1,11 +1,11 @@
 # Smart Home Automation System
 
-A microcontroller-based home automation project built using *ESP32* and Arduino C/C++. It allows controlling appliances and an electronic door lock remotely using a web interface and Bluetooth.
+A microcontroller-based home automation project built using *ESP32* and Arduino C/C++. It allows controlling appliances and an electronic door lock remotely using a web interface.
 
 ## Features
 - Appliance control via relay modules
 - Servo-based electronic door lock
-- Wireless control using HC-05 Bluetooth module and an HTML/CSS web server
+- Wireless control using HTML/CSS web server
 
 ## Hardware Used
 - ESP32 Development Board
